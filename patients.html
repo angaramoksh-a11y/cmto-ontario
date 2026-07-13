@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For the public — Find an RMT & know your rights · CMTO</title>
+<meta name="description" content="For the public: search CMTO’s register to check a Registered Massage Therapist, learn how regulation protects you, know what to expect at an appointment, and raise a concern.">
+<link rel="icon" href="assets/favicon-16x16.png" sizes="16x16">
+<link rel="alternate" hreflang="fr" href="https://www.cmto.com/en-francais/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.cmto.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "RMT Patients",
+      "item": "https://www.cmto.com/rmt-patients/"
+    }
+  ]
+}
+</script>
+<style>
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:600;font-display:swap;src:url("assets/fonts/sourceserif4-italic.woff2") format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/sourceserif4.woff2") format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/sourceserif4.woff2") format("woff2")}
+@font-face{font-family:"Public Sans";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/publicsans.woff2") format("woff2")}
+@font-face{font-family:"Public Sans";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/publicsans.woff2") format("woff2")}
+@font-face{font-family:"Public Sans";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/publicsans.woff2") format("woff2")}
+/* ================= TOKENS (locked) ================= */
+:root{
+  --h1: clamp(2.4rem, 5vw, 4rem);
+  --h2: clamp(1.8rem, 3.2vw, 2.6rem);
+  --h3: clamp(1.35rem, 2.2vw, 1.7rem);
+  --h4: 1.2rem;  --h5: 1.05rem;  --h6: 0.95rem;
+  --p: 1.05rem;  --small: 0.85rem;  --eyebrow: 0.72rem;
+  --lh-tight: 1.12;  --lh-body: 1.6;
+
+  --gutter: clamp(20px, 15vw, 208px);
+  --sec-pad: clamp(72px, 9vw, 128px);
+
+  --paper:   #fbfaf7;
+  --ink:     #14212b;
+  --grey:    #4c5a66;
+  --navy:    #064c7e;   /* CMTO deep navy (theirs) */
+  --navy-deep:#0a2c44;
+  --blue:    #0168b3;   /* CMTO brand blue (theirs) */
+  --link:    #085a8f;   /* AA-safe blue for text links */
+  --tint:    #e8f2fa;
+  --tint2:   #d9ebf7;
+  --sky:     #c7e8ff;   /* theirs */
+  --cream:   #f6f0e2;   /* warmed from their #f2e8bc */
+  --line:    #e4e1d8;
+  --line-blue:#c3d9ea;
+  --alert:   #b02121;   /* their red, contrast-audited */
+  --teal:    #0e6e74;   /* STRiVE teal, AA-darkened */
+
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{
+  font-family:var(--sans);
+  font-size:var(--p);
+  line-height:var(--lh-body);
+  color:var(--ink);
+  background:var(--paper);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+h1,h2,h3{font-family:var(--serif);line-height:var(--lh-tight);color:var(--ink);font-weight:600;letter-spacing:-0.01em}
+h1{font-size:var(--h1)}
+h2{font-size:var(--h2)}
+h3{font-size:var(--h3)}
+h4{font-size:var(--h4);font-weight:700}
+p{font-size:var(--p)}
+img{max-width:100%;display:block}
+a{color:var(--link)}
+ul{list-style:none}
+
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ============ A11Y: skip link + focus ============ */
+.skip{
+  position:fixed;top:14px;left:14px;z-index:1200;
+  transform:translateY(-260%);
+  background:var(--navy);color:#fff;
+  padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;
+  transition:transform .18s ease;
+}
+.skip:focus{transform:none;outline:3px solid var(--sky);outline-offset:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:3px}
+.band-dark :focus-visible, .band-dark a:focus-visible, footer :focus-visible{outline-color:var(--sky)}
+
+/* ============ storyboard chrome ============ */
+.sb-badge{
+  position:fixed;top:16px;right:16px;padding:4px 10px;
+  font-size:0.72rem;letter-spacing:.14em;text-transform:uppercase;
+  border:1px solid currentColor;z-index:999;color:var(--ink);
+  background:rgba(251,250,247,.82);backdrop-filter:blur(6px);border-radius:4px;
+  font-weight:600;
+}
+.ribbon{
+  position:fixed;bottom:16px;left:16px;z-index:999;
+  background:var(--navy-deep);color:#f2f7fb;
+  font-size:0.72rem;letter-spacing:.06em;font-weight:600;
+  padding:7px 12px;border-radius:6px;box-shadow:0 4px 18px rgba(10,44,68,.28);
+}
+
+/* ============ header ============ */
+header.site{
+  position:sticky;top:0;z-index:120;
+  background:rgba(251,250,247,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  padding:0 var(--gutter);
+  display:flex;align-items:center;gap:26px;
+  min-height:78px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;flex:0 0 auto;padding:8px 0}
+.brand img{height:52px;width:auto}
+nav.primary{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav.primary a{
+  color:var(--ink);text-decoration:none;font-weight:600;font-size:.94rem;
+  padding:10px 12px;border-radius:8px;
+}
+nav.primary a:hover{background:var(--tint);color:var(--navy)}
+.util{display:flex;align-items:center;gap:10px;flex:0 0 auto;margin-left:auto}
+.lang-btn{
+  font:inherit;font-weight:700;font-size:.8rem;letter-spacing:.08em;
+  border:1.5px solid var(--navy);color:var(--navy);background:transparent;
+  padding:8px 13px;border-radius:999px;cursor:pointer;min-height:38px;
+}
+.lang-btn:hover{background:var(--tint)}
+.login-link{
+  display:inline-flex;align-items:center;gap:6px;
+  color:var(--navy);text-decoration:none;font-weight:600;font-size:.94rem;
+  padding:9px 12px;border-radius:8px;
+}
+.login-link:hover{background:var(--tint)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--navy);color:#fff;text-decoration:none;
+  font-weight:600;font-size:.97rem;
+  padding:13px 22px;border-radius:9px;border:1.5px solid var(--navy);
+  min-height:46px;
+  transition:transform .16s ease, background .16s ease, box-shadow .16s ease;
+}
+.btn:hover{background:#053c64;transform:translateY(-1px);box-shadow:0 6px 18px rgba(6,76,126,.22)}
+.btn.small{padding:10px 18px;min-height:42px;font-size:.9rem}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--tint);box-shadow:none}
+.btn.on-dark{background:#fff;color:var(--navy-deep);border-color:#fff}
+.btn.on-dark:hover{background:var(--sky);border-color:var(--sky);color:var(--navy-deep)}
+
+/* ============ shared section scaffolding ============ */
+section{padding:var(--sec-pad) var(--gutter)}
+.kick{
+  display:flex;align-items:center;gap:10px;
+  font-size:var(--eyebrow);letter-spacing:.18em;text-transform:uppercase;
+  font-weight:700;color:var(--navy);margin-bottom:18px;
+}
+.kick svg{flex:0 0 auto}
+.band-dark .kick{color:var(--sky)}
+.lede{color:var(--grey);max-width:62ch;margin-top:18px}
+.band-dark{background:var(--navy-deep);color:#eaf3fa}
+.band-dark h2,.band-dark h3{color:#fff}
+.band-dark p{color:#cfe2f0}
+.band-tint{background:var(--tint)}
+.band-cream{background:var(--cream)}
+
+/* reveal system — hidden states ONLY under html.anim (headless-safe) */
+html.anim .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease, transform .7s ease}
+html.anim .rv.in{opacity:1;transform:none}
+html.no-motion .rv{opacity:1!important;transform:none!important}
+@media (prefers-reduced-motion: reduce){
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .drift g{animation:none!important}
+  .btn{transition:none}
+}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  padding-top:clamp(58px,7vw,96px);
+  padding-bottom:clamp(120px,12vw,180px);
+}
+.eyebrow-row{font-size:var(--eyebrow);letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--navy)}
+.fr-name{
+  font-family:var(--serif);font-style:italic;font-weight:600;
+  color:var(--grey);font-size:1.02rem;margin-top:10px;letter-spacing:.01em;
+}
+.hero h1{max-width:17ch;margin-top:22px;font-size:clamp(2.3rem,3.6vw,3.35rem)}
+.wave-u{position:relative;white-space:nowrap}
+.wave-u svg{position:absolute;left:0;bottom:-.44em;width:100%;height:.58em;overflow:visible}
+.hero .lede{font-size:1.13rem;margin-top:26px}
+.search-cta{
+  margin-top:34px;
+  display:flex;align-items:center;gap:16px;
+  background:#fff;border:1.5px solid var(--line-blue);
+  border-radius:14px;padding:16px 20px;max-width:660px;
+  text-decoration:none;box-shadow:0 2px 14px rgba(6,76,126,.07);
+  transition:box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+}
+.search-cta:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(6,76,126,.14);border-color:var(--blue)}
+.search-cta .mag{
+  flex:0 0 46px;height:46px;border-radius:50%;
+  background:var(--navy);display:grid;place-items:center;
+}
+.search-cta .s-label{font-weight:700;color:var(--ink);font-size:1.06rem;line-height:1.3}
+.search-cta .s-sub{color:var(--grey);font-size:var(--small);margin-top:3px}
+.search-cta .go{margin-left:auto;color:var(--navy);font-size:1.35rem;transition:transform .18s ease}
+.search-cta:hover .go{transform:translateX(4px)}
+.hero-note{margin-top:14px;color:var(--grey);font-size:var(--small);max-width:60ch}
+
+/* hero top split — lead copy left, protection ledger right */
+.hero-top{
+  display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+  gap:clamp(36px,5vw,76px);align-items:center;
+  position:relative;z-index:2;
+}
+.hero-side{
+  background:var(--navy);color:#eaf3fa;
+  border-radius:18px;padding:30px 30px 24px;
+  box-shadow:0 24px 54px rgba(6,76,126,.22);
+}
+.hs-kick{
+  display:flex;align-items:center;gap:10px;
+  font-size:var(--eyebrow);letter-spacing:.18em;text-transform:uppercase;
+  font-weight:700;color:var(--sky);
+}
+.hs-kick svg{flex:0 0 auto}
+.hs-title{font-family:var(--serif);font-weight:600;font-size:1.5rem;line-height:1.22;color:#fff;margin-top:10px;letter-spacing:-0.01em}
+.hs-steps{margin-top:16px;list-style:none}
+.hs-steps li + li{border-top:1px solid rgba(199,232,255,.22)}
+.hs-steps a{
+  display:flex;align-items:baseline;gap:14px;
+  padding:13px 2px;text-decoration:none;color:#eaf3fa;border-radius:6px;
+}
+.hs-steps .hs-n{
+  flex:0 0 26px;font-family:var(--serif);font-style:italic;font-weight:600;
+  color:var(--sky);font-size:1.02rem;
+}
+.hs-steps strong{display:block;color:#fff;font-size:.99rem;font-weight:700;line-height:1.35}
+.hs-steps .hs-p{display:block;color:#b9d4e6;font-size:.88rem;line-height:1.5;margin-top:3px}
+.hs-steps .hs-go{margin-left:auto;align-self:center;color:var(--sky);font-size:1.1rem;transition:transform .16s ease}
+.hs-steps a:hover strong{text-decoration:underline;text-underline-offset:3px}
+.hs-steps a:hover .hs-go{transform:translateX(3px)}
+.hero-side :focus-visible{outline-color:var(--sky)}
+.hs-law{
+  margin-top:14px;padding-top:14px;border-top:1px solid rgba(199,232,255,.22);
+  color:#b3cede;font-size:.8rem;line-height:1.55;
+}
+
+/* doors */
+.doors{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+  margin-top:clamp(44px,5vw,64px);position:relative;z-index:2;
+}
+.door{
+  background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);
+  border-radius:13px;padding:26px 26px 22px;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.door:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(6,76,126,.12)}
+.door .d-eyebrow{font-size:var(--eyebrow);letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--navy)}
+.door h3{margin-top:10px;font-size:1.32rem}
+.door p{color:var(--grey);font-size:.96rem;margin-top:8px}
+.door ul{margin-top:16px;border-top:1px solid var(--line)}
+.door li a{
+  display:flex;align-items:center;gap:8px;justify-content:space-between;
+  padding:11px 2px;border-bottom:1px solid var(--line);
+  text-decoration:none;color:var(--navy);font-weight:600;font-size:.95rem;
+}
+.door li a::after{content:"→";color:var(--blue);transition:transform .16s ease}
+.door li a:hover::after{transform:translateX(3px)}
+.door li a:hover{color:var(--blue)}
+
+/* hero waves (brand motif from the CMTO shield) */
+.drift{position:absolute;left:0;right:0;bottom:0;width:100%;height:200px;z-index:1;pointer-events:none}
+.drift g{animation:drift 70s linear infinite}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-1440px)}}
+html.no-motion .drift g{animation:none}
+
+/* ============ FR notice band ============ */
+.fr-note{
+  display:none;
+  background:var(--navy);color:#eaf3fa;
+  padding:18px var(--gutter);font-size:.97rem;
+}
+html.fr .fr-note{display:block}
+.fr-note a{color:var(--sky);font-weight:600}
+
+/* ============ look before you book ============ */
+.lbyb{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,5vw,72px);align-items:center}
+.reg-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.reg-fields li{
+  background:#fff;border:1px solid var(--line-blue);border-radius:9px;
+  padding:12px 14px;font-weight:600;font-size:.93rem;color:var(--navy);
+  display:flex;align-items:center;gap:10px;
+}
+.reg-fields li svg{flex:0 0 auto}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;align-items:center}
+.text-link{color:var(--link);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.text-link:hover{color:var(--navy)}
+.duo{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 18px 44px rgba(6,76,126,.14)}
+.duo img{width:100%;height:100%;object-fit:cover;filter:saturate(.74) contrast(1.02)}
+.duo::after{content:"";position:absolute;inset:0;background:var(--navy);opacity:.14;mix-blend-mode:multiply}
+.img-cap{margin-top:12px;color:var(--grey);font-size:var(--small)}
+.fig-wave{position:relative}
+.fig-wave > svg{position:absolute;top:-17px;right:22px;z-index:2}
+
+/* ============ protected titles ============ */
+.titles-band{background:var(--navy);color:#eaf3fa}
+.titles-band h2{color:#fff}
+.titles-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+.t-pair{
+  border:1px solid rgba(199,232,255,.28);border-radius:11px;padding:18px 20px;
+  display:flex;flex-direction:column;gap:4px;background:rgba(255,255,255,.045);
+}
+.t-pair .en{font-weight:700;color:#fff;font-size:1.02rem}
+.t-pair .fr{font-family:var(--serif);font-style:italic;color:var(--sky);font-size:1.02rem}
+.titles-band .after{margin-top:26px;font-size:.95rem;color:#cfe2f0}
+.titles-band .after a{color:var(--sky);font-weight:600}
+
+/* ============ what we do ============ */
+.role-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(40px,5vw,80px);margin-top:clamp(36px,4vw,56px)}
+.func{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.func:last-child{border-bottom:1px solid var(--line)}
+.func .num{
+  font-weight:700;font-size:.82rem;letter-spacing:.14em;color:var(--blue);
+  padding-top:5px;display:flex;align-items:flex-start;gap:8px;
+}
+.func .num::after{content:"";height:1px;background:var(--line-blue);flex:1;margin-top:.55em}
+.func h3{font-size:1.18rem;font-family:var(--sans);font-weight:700;letter-spacing:0}
+.func p{color:var(--grey);font-size:.97rem;margin-top:6px;max-width:56ch}
+.since{
+  background:var(--cream);border:1px solid #e8dfc8;border-radius:16px;
+  padding:34px 32px;position:relative;overflow:hidden;align-self:start;
+}
+.since .big{
+  font-family:var(--serif);font-weight:700;font-size:clamp(3.4rem,5vw,4.6rem);
+  line-height:1;color:var(--navy);letter-spacing:-.02em;
+}
+.since .cap{font-size:var(--eyebrow);letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--navy);margin-top:6px}
+.since p{color:#4d4636;font-size:.95rem;margin-top:16px}
+.since a{display:inline-block;margin-top:16px}
+.vision{
+  margin-top:clamp(40px,5vw,64px);border-left:3px solid var(--blue);
+  padding:6px 0 6px 26px;max-width:56ch;
+}
+.vision p{font-family:var(--serif);font-size:1.35rem;line-height:1.4;color:var(--ink)}
+.vision cite{display:block;font-style:normal;font-size:var(--small);color:var(--grey);margin-top:10px;font-family:var(--sans)}
+
+/* ============ standards + strive ============ */
+.two-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:clamp(36px,4vw,54px)}
+.fcard{
+  background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.fcard:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(6,76,126,.11)}
+.fcard .media{position:relative;aspect-ratio:21/9;overflow:hidden}
+.fcard .media img{width:100%;height:100%;object-fit:cover;filter:saturate(.74) contrast(1.02)}
+.fcard .media::after{content:"";position:absolute;inset:0;background:var(--navy);opacity:.14;mix-blend-mode:multiply}
+.fcard .media.logo-media{background:var(--tint);display:grid;place-items:center}
+.fcard .media.logo-media::after{display:none}
+.fcard .media.logo-media img{width:min(58%,300px);height:auto;object-fit:contain;filter:none}
+.fcard .body{padding:28px 28px 26px;display:flex;flex-direction:column;flex:1}
+.fcard h3{font-size:1.35rem}
+.fcard .body > p{color:var(--grey);font-size:.97rem;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{
+  font-size:.8rem;font-weight:600;color:var(--navy);
+  background:var(--tint);border:1px solid var(--line-blue);
+  padding:5px 11px;border-radius:999px;
+}
+.chips span.more{background:transparent;border-style:dashed;color:var(--grey)}
+.fcard .links{margin-top:auto;padding-top:22px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.strive-tag{border-top:3px solid var(--teal)}
+.std-tag{border-top:3px solid var(--blue)}
+
+/* ============ complaints band ============ */
+.acc-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(40px,5vw,76px);align-items:start;margin-top:clamp(30px,4vw,46px)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.fact{
+  border:1px solid rgba(199,232,255,.26);border-radius:12px;padding:20px 20px 18px;
+  background:rgba(255,255,255,.045);
+}
+.fact .f-big{font-family:var(--serif);font-weight:700;font-size:1.9rem;color:#fff;line-height:1.05}
+.fact p{font-size:.88rem;margin-top:8px;color:#b9d4e6}
+.audio-call{
+  margin-top:22px;display:flex;gap:16px;align-items:flex-start;
+  background:rgba(199,232,255,.1);border:1px solid rgba(199,232,255,.3);
+  border-radius:13px;padding:20px 22px;
+}
+.audio-call .ic{flex:0 0 42px;height:42px;border-radius:50%;background:var(--sky);display:grid;place-items:center}
+.audio-call h3{font-size:1.06rem;font-family:var(--sans);font-weight:700;letter-spacing:0}
+.audio-call p{font-size:.92rem;margin-top:5px}
+.audio-call a{color:var(--sky);font-weight:600}
+.zero{
+  background:#fff;border-radius:13px;border-left:4px solid var(--alert);
+  padding:24px 26px;color:var(--ink);
+}
+.zero h3{font-family:var(--sans);font-size:1.08rem;font-weight:700;letter-spacing:0;color:var(--ink)}
+.zero p{color:var(--grey);font-size:.94rem;margin-top:8px}
+.zero .links{margin-top:14px;display:flex;gap:16px;flex-wrap:wrap}
+.zero a{color:#8c1a1a;font-weight:600}
+.acc-side .duo{margin-top:22px}
+.acc-side .img-cap{color:#9dbdd4}
+.acc-ctas{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:34px}
+.acc-ctas .text-link{color:var(--sky)}
+.acc-ctas .text-link:hover{color:#fff}
+.shield-mark{position:absolute;right:calc(var(--gutter)*.35);top:44px;opacity:.06;pointer-events:none}
+.band-dark{position:relative;overflow:hidden}
+
+/* ============ news ============ */
+.news-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(30px,4vw,46px)}
+.ncard{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:26px;
+  display:flex;flex-direction:column;gap:14px;text-decoration:none;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.ncard:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(6,76,126,.1)}
+.ncard .tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--navy);border:1px solid var(--line-blue);
+}
+.ncard .tag.alert{background:#faecec;color:#8c1a1a;border-color:#ecc9c9}
+.ncard h3{font-size:1.13rem;line-height:1.35;color:var(--ink)}
+.ncard .read{margin-top:auto;color:var(--link);font-weight:600;font-size:.9rem}
+.ncard:hover .read{color:var(--navy)}
+
+/* ============ mailing list ============ */
+.ml-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,5vw,72px);align-items:start}
+form.ml{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.wide{grid-column:1/-1}
+.field label{font-weight:600;font-size:.9rem}
+.field .req{color:var(--alert)}
+.field input,.field select{
+  font:inherit;padding:13px 14px;border:1.5px solid var(--line-blue);
+  border-radius:9px;background:#fff;color:var(--ink);min-height:48px;
+}
+.field input:hover,.field select:hover{border-color:var(--blue)}
+form.ml .btn{grid-column:1/-1;justify-self:start}
+.form-note{grid-column:1/-1;color:var(--grey);font-size:var(--small)}
+
+/* ============ footer ============ */
+footer.site{
+  background:var(--navy-deep);color:#cfe2f0;
+  padding:var(--sec-pad) var(--gutter) 40px;
+}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:clamp(30px,4vw,60px)}
+.f-brand .logo-chip{display:inline-block;background:#fff;border-radius:10px;padding:10px 14px}
+.f-brand img{height:52px;width:auto}
+.f-brand .fr{font-family:var(--serif);font-style:italic;color:#9dbdd4;margin-top:14px;font-size:.97rem}
+.f-brand p{font-size:.9rem;color:#9dbdd4;margin-top:14px;max-width:34ch}
+footer h4{color:#fff;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+footer ul li{margin-bottom:10px}
+footer a{color:#cfe2f0;text-decoration:none;font-size:.95rem}
+footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+address{font-style:normal;font-size:.95rem;line-height:1.7}
+address a{color:var(--sky)}
+.socials{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.socials a{
+  display:grid;place-items:center;width:40px;height:40px;border-radius:50%;
+  border:1px solid rgba(199,232,255,.34);
+}
+.socials a:hover{background:rgba(199,232,255,.14);text-decoration:none}
+.f-bottom{
+  margin-top:clamp(40px,5vw,64px);padding-top:24px;
+  border-top:1px solid rgba(199,232,255,.18);
+  display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  font-size:var(--small);color:#9dbdd4;
+}
+.f-bottom .legal-links{display:flex;gap:18px;flex-wrap:wrap}
+.f-bottom a{color:#9dbdd4;font-size:var(--small);text-decoration:underline;text-underline-offset:3px}
+.f-bottom a:hover{color:#fff}
+
+/* ============ responsive ============ */
+@media (max-width:1180px){
+  :root{--gutter: clamp(20px, 7vw, 90px)}
+}
+/* keep the fixed sb-badge clear of the header nav below wide-gutter widths */
+@media (max-width:1380px){
+  .nav-wrap{padding-right:max(var(--gutter), 152px)}
+}
+@media (max-width:980px){
+  .hero-top{grid-template-columns:1fr;gap:34px}
+  .doors{grid-template-columns:1fr}
+  .lbyb,.role-grid,.acc-grid,.ml-grid{grid-template-columns:1fr}
+  .two-cards{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .titles-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr 1fr}
+  .nav-wrap{gap:10px;padding-top:10px;padding-bottom:14px;padding-right:var(--gutter)}
+  .brand{width:100%;padding-right:130px} /* keep the fixed sb-badge clear */
+  .util{width:100%;margin-left:0;flex-wrap:wrap}
+  nav.primary{order:3;width:100%;margin-left:0}
+}
+@media (max-width:640px){
+  .util .btn.small{flex:1 1 100%;justify-content:center}
+  .reg-fields{grid-template-columns:1fr}
+  form.ml{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr}
+  .hero h1 .wave-u{white-space:normal}
+  .wave-u svg{display:none}
+  .search-cta .s-sub{display:none}
+  .hero-side{padding:24px 20px 18px}
+}
+
+
+/* ===== pages.css ===== */
+/* ============================================================
+   PAGES.CSS — shared components for CMTO sub-pages
+   Sits on top of shared.css (the approved home base, unchanged).
+   Uses the same tokens, palette, wave motif and type scale.
+   ============================================================ */
+
+/* active nav state */
+nav.primary a[aria-current="page"]{background:var(--tint);color:var(--navy)}
+nav.primary a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--blue)}
+
+/* ---------- page hero ---------- */
+.phero{
+  position:relative;overflow:hidden;
+  padding-top:clamp(34px,4.4vw,60px);
+  padding-bottom:clamp(46px,6vw,80px);
+  border-bottom:1px solid var(--line);
+}
+.phero.on-tint{background:var(--tint);border-bottom-color:var(--line-blue)}
+.crumbs{
+  display:flex;gap:9px;flex-wrap:wrap;align-items:center;
+  font-size:.82rem;color:var(--grey);margin-bottom:22px;
+}
+.crumbs a{color:var(--link);text-decoration:none}
+.crumbs a:hover{text-decoration:underline;text-underline-offset:3px}
+.crumbs [aria-current]{color:var(--grey);font-weight:600}
+.crumbs .sep{color:var(--line-blue)}
+.phero h1{max-width:19ch;margin-top:16px;font-size:clamp(2.05rem,3.3vw,2.95rem)}
+.phero .lede{font-size:1.13rem;margin-top:22px;max-width:64ch}
+.jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.jump a{
+  font-size:.85rem;font-weight:600;color:var(--navy);
+  background:#fff;border:1px solid var(--line-blue);
+  padding:8px 15px;border-radius:999px;text-decoration:none;
+  transition:background .16s ease, border-color .16s ease;
+}
+.jump a:hover{background:var(--tint);border-color:var(--blue)}
+.phero .p-wave{position:absolute;left:0;bottom:-2px;width:100%;height:26px;opacity:.5;pointer-events:none}
+
+/* ---------- generic layout helpers ---------- */
+.measure{max-width:68ch}
+.lead-2{color:var(--grey);max-width:64ch;margin-top:18px;font-size:1.06rem}
+.sec-head{max-width:66ch}
+.sec-head .lede{margin-top:16px}
+.cols{display:grid;gap:22px;margin-top:clamp(30px,3.4vw,48px)}
+.cols-2{grid-template-columns:1fr 1fr}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,5vw,72px);align-items:start}
+.split.even{grid-template-columns:1fr 1fr}
+.stack-lg > * + *{margin-top:clamp(30px,3.6vw,52px)}
+
+/* ---------- info / link cards ---------- */
+.info{
+  background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);
+  border-radius:13px;padding:26px 26px 22px;display:flex;flex-direction:column;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.info:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(6,76,126,.12)}
+.info.teal-top{border-top-color:var(--teal)}
+.info.warm-top{border-top-color:#c2ba96}
+.info .eyebrow{font-size:var(--eyebrow);letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--navy)}
+.info .num{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--blue);font-size:1.1rem}
+.info h3{margin-top:10px;font-size:1.24rem}
+.info p{color:var(--grey);font-size:.96rem;margin-top:8px}
+.info .arrow{
+  margin-top:auto;padding-top:18px;color:var(--link);font-weight:600;
+  font-size:.93rem;text-decoration:none;display:inline-flex;align-items:center;gap:7px;
+}
+.info .arrow::after{content:"→";transition:transform .16s ease}
+.info a.arrow:hover{color:var(--navy)}
+.info a.arrow:hover::after{transform:translateX(3px)}
+.info .arrow.ext::after{content:"↗"}
+
+/* ---------- arrow link list ---------- */
+.llist{border-top:1px solid var(--line);margin-top:4px}
+.llist li a{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 2px;border-bottom:1px solid var(--line);
+  text-decoration:none;color:var(--navy);font-weight:600;font-size:.98rem;
+}
+.llist li a .desc{display:block;color:var(--grey);font-weight:400;font-size:.88rem;margin-top:3px}
+.llist li a .lx{flex:1}
+.llist li a .ar{flex:0 0 auto;color:var(--blue);transition:transform .16s ease}
+.llist li a:hover{color:var(--blue)}
+.llist li a:hover .ar{transform:translateX(3px)}
+
+/* ---------- callouts ---------- */
+.callout{
+  background:var(--tint);border:1px solid var(--line-blue);border-radius:14px;
+  padding:26px 28px;display:flex;gap:18px;align-items:flex-start;
+}
+.callout.warm{background:var(--cream);border-color:#e8dfc8}
+.callout .ic{flex:0 0 44px;height:44px;border-radius:50%;background:var(--navy);display:grid;place-items:center}
+.callout .ic svg{display:block}
+.callout h3{font-family:var(--sans);font-weight:700;font-size:1.12rem;letter-spacing:0;color:var(--ink)}
+.callout p{color:var(--grey);margin-top:7px;font-size:.97rem;max-width:64ch}
+.callout a{color:var(--link);font-weight:600}
+.callout .lang-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.callout .lang-pills span{
+  font-size:.8rem;font-weight:600;color:var(--navy);background:#fff;
+  border:1px solid var(--line-blue);padding:5px 12px;border-radius:999px;
+}
+
+/* alert / red-accent box */
+.alertbox{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--alert);
+  border-radius:13px;padding:24px 26px;
+}
+.alertbox h3{font-family:var(--sans);font-weight:700;font-size:1.14rem;letter-spacing:0;color:var(--ink)}
+.alertbox p{color:var(--grey);margin-top:8px;font-size:.96rem}
+.alertbox .links{margin-top:14px;display:flex;gap:18px;flex-wrap:wrap}
+.alertbox .links a{color:#8c1a1a;font-weight:600;text-decoration:none}
+.alertbox .links a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- stat row ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(24px,3vw,36px)}
+.stat{background:var(--tint);border:1px solid var(--line-blue);border-radius:13px;padding:24px 22px}
+.stat .n{font-family:var(--serif);font-weight:700;font-size:1.85rem;color:var(--navy);line-height:1.05;letter-spacing:-.01em}
+.stat p{color:var(--grey);font-size:.9rem;margin-top:9px}
+
+/* ---------- numbered process (reuses .func look, page-scoped tweaks) ---------- */
+.proc{margin-top:clamp(26px,3vw,40px)}
+.proc .func{grid-template-columns:52px 1fr;gap:20px}
+.proc .func h3{font-size:1.12rem}
+
+/* ---------- native accessible FAQ / disclosure ---------- */
+details.faq{
+  border:1px solid var(--line);border-radius:12px;background:#fff;
+  margin-top:12px;overflow:hidden;
+}
+details.faq + details.faq{margin-top:10px}
+details.faq summary{
+  cursor:pointer;padding:18px 22px;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;
+  font-size:1.02rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--blue);font-size:1.5rem;line-height:1;flex:0 0 auto}
+details.faq[open] summary::after{content:"\2013"}
+details.faq summary:focus-visible{outline:3px solid var(--blue);outline-offset:-3px;border-radius:8px}
+details.faq .fa-body{padding:2px 22px 20px;color:var(--grey);font-size:.97rem;max-width:70ch}
+details.faq .fa-body a{color:var(--link);font-weight:600}
+
+/* ---------- CTA band ---------- */
+.cta{display:flex;gap:28px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.cta .cta-copy{max-width:34ch}
+.cta h2{color:#fff}
+.cta p{margin-top:12px;color:#cfe2f0}
+.cta .btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.band-dark .text-link{color:var(--sky)}
+.band-dark .text-link:hover{color:#fff}
+
+/* ---------- inline bits ---------- */
+.inline-fr{font-family:var(--serif);font-style:italic;color:var(--grey)}
+.band-dark .inline-fr{color:var(--sky)}
+.badge-note{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;
+  color:var(--navy);background:var(--tint);border:1px solid var(--line-blue);
+  padding:6px 13px;border-radius:999px;margin-bottom:18px;
+}
+.pagefoot-note{color:var(--grey);font-size:var(--small);margin-top:16px}
+.prose p + p{margin-top:16px}
+.prose p{color:var(--grey);max-width:68ch}
+.prose strong{color:var(--ink)}
+
+/* search-cta reused on patients page — small variant already in shared.css */
+
+/* ---------- standards library (used on standards.html; base here) ---------- */
+.filterbar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:clamp(26px,3vw,40px)}
+.searchwrap{position:relative;flex:1 1 300px;max-width:420px}
+.searchwrap svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);pointer-events:none}
+.searchwrap input{
+  width:100%;font:inherit;padding:13px 14px 13px 44px;border:1.5px solid var(--line-blue);
+  border-radius:10px;background:#fff;color:var(--ink);min-height:48px;
+}
+.searchwrap input:hover{border-color:var(--blue)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{
+  font:inherit;font-weight:600;font-size:.86rem;cursor:pointer;
+  color:var(--navy);background:#fff;border:1.5px solid var(--line-blue);
+  padding:9px 15px;border-radius:999px;min-height:40px;
+}
+.filters button:hover{background:var(--tint)}
+.filters button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.std-count{color:var(--grey);font-size:.9rem;margin-top:18px}
+.std-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.std{
+  background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);
+  border-radius:12px;padding:22px 22px 20px;display:flex;flex-direction:column;
+}
+.std.key{border-top-color:var(--teal)}
+.std .std-cat{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
+.std h3{font-size:1.12rem;margin-top:9px}
+.std p{color:var(--grey);font-size:.9rem;margin-top:8px;flex:1}
+.std .std-tagline{margin-top:14px;font-size:.78rem;color:var(--grey);font-weight:600}
+.no-results{display:none;color:var(--grey);margin-top:22px}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .cols-2,.cols-3,.split,.split.even,.std-grid,.stats{grid-template-columns:1fr}
+  .cta{align-items:flex-start}
+}
+@media (max-width:640px){
+  .filterbar{flex-direction:column;align-items:stretch}
+  .searchwrap{max-width:none}
+}
+
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+<div class="sb-badge" aria-hidden="true">Storyboard</div>
+<div class="ribbon">CMTO — design concept · not the official site</div>
+
+<header class="site">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html" aria-label="College of Massage Therapists of Ontario — home">
+      <img src="assets/logo.png" alt="College of Massage Therapists of Ontario" width="246" height="134">
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="patients.html" aria-current="page" data-i="nav_public">For the public</a>
+      <a href="rmts.html" data-i="nav_rmts">For RMTs</a>
+      <a href="become-an-rmt.html" data-i="nav_become">Become an RMT</a>
+      <a href="complaints.html" data-i="nav_complaints">Complaints</a>
+      <a href="about-cmto.html" data-i="nav_about">About</a>
+    </nav>
+    <div class="util">
+      <button class="lang-btn" id="langToggle" aria-pressed="false" lang="fr">FR — Français</button>
+      <a class="login-link" href="https://cmto.ca.thentiacloud.net/webs/cmto/service/#/login" data-i="nav_login">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4 0-7.5 2.2-7.5 5v2h15v-2c0-2.8-3.5-5-7.5-5Z" fill="currentColor"/></svg>
+        <span data-i="nav_login_t">Registrant login</span></a>
+      <a class="btn small" href="https://cmto.ca.thentiacloud.net/webs/cmto/register/#/" data-i="nav_find">Find an RMT</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="phero on-tint" id="top" aria-labelledby="ph-h">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i="crumb_home">Home</a><span class="sep" aria-hidden="true">/</span><span aria-current="page" data-i="crumb_cur">RMT Patients</span></nav>
+    <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#0168b3" stroke-width="1.8" stroke-linecap="round"/></svg><span data-i="he_eyebrow">For the public · Patients</span></p>
+    <h1 id="ph-h" class="rv"><span data-i="he_h1a">Massage therapy you can</span> <span class="wave-u"><span data-i="he_h1b">trust</span><svg viewBox="0 0 220 22" preserveAspectRatio="none" aria-hidden="true"><path d="M2 11 C 22 3, 40 3, 58 11 S 96 19, 114 11 S 152 3, 170 11 S 208 19, 218 11" fill="none" stroke="#0168b3" stroke-width="3.2" stroke-linecap="round" opacity=".85"/></svg></span><span data-i="he_h1c">.</span></h1>
+    <p class="lede rv" data-i="he_lede">Massage therapy is one of Ontario’s regulated health professions. Before you book, you can check that your therapist is registered — and know exactly what to expect.</p>
+    <nav class="jump rv" aria-label="On this page">
+      <a href="#find" data-i="j:Find an RMT">Find an RMT</a>
+      <a href="#book" data-i="j:Look before you book">Look before you book</a>
+      <a href="#protect" data-i="j:How you’re protected">How you’re protected</a>
+      <a href="#expect" data-i="j:What to expect">What to expect</a>
+      <a href="#safety" data-i="j:Your safety">Your safety</a>
+      <a href="#concerns" data-i="j:Concerns">Concerns</a>
+    </nav>
+  </section>
+
+  <div class="fr-note" lang="fr" role="note">
+    <strong>La suite de cette page est présentée en anglais.</strong>
+    La refonte proposée prévoit une parité complète anglais-français, page par page.
+    <a href="https://www.cmto.com/en-francais/">Consulter les documents en français de l’Ordre →</a>
+  </div>
+
+  <div lang="en">
+
+  <!-- FIND AN RMT -->
+  <section id="find" aria-labelledby="find-h">
+    <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#0168b3" stroke-width="1.8" stroke-linecap="round"/></svg>Find an RMT</p>
+    <h2 id="find-h" class="rv">Is your massage therapist registered?</h2>
+    <p class="lede rv">CMTO’s public register is the official, free way to confirm that a massage therapist is authorized to practise in Ontario. Search by name to check any RMT.</p>
+    <a class="search-cta rv" href="https://cmto.ca.thentiacloud.net/webs/cmto/register/#/">
+      <span class="mag" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="#fff" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </span>
+      <span>
+        <span class="s-label">Search the public register</span>
+        <span class="s-sub">The official register — check any RMT’s registration details and conduct history, free.</span>
+      </span>
+      <span class="go" aria-hidden="true">&rarr;</span>
+    </a>
+  </section>
+
+  <!-- LOOK BEFORE YOU BOOK -->
+  <section id="book" class="band-tint" aria-labelledby="book-h">
+    <div class="split">
+      <div>
+        <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#0168b3" stroke-width="1.8" stroke-linecap="round"/></svg>Look before you book</p>
+        <h2 id="book-h" class="rv">Six things the register can tell you.</h2>
+        <p class="lede rv">Before your next appointment, the public register confirms a therapist is registered, in good standing, and authorized to practise — and shows you:</p>
+        <ul class="reg-fields rv">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="#0168b3" stroke-width="2"/><path d="m4 7 8 6 8-6" stroke="#0168b3" stroke-width="2"/></svg>Contact information</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" stroke="#0168b3" stroke-width="2"/><circle cx="12" cy="10" r="2.6" stroke="#0168b3" stroke-width="2"/></svg>Practice location</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h14v16l-3.5-2.5L12 20l-3.5-2.5L5 20z" stroke="#0168b3" stroke-width="2" stroke-linejoin="round"/></svg>Registration details</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#0168b3" stroke-width="2"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18" stroke="#0168b3" stroke-width="1.6"/></svg>Languages spoken</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="4" stroke="#0168b3" stroke-width="2"/><path d="M4.5 20c1.2-3.4 4.1-5 7.5-5s6.3 1.6 7.5 5" stroke="#0168b3" stroke-width="2" stroke-linecap="round"/></svg>Preferred gender</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4.5 6v5.2c0 4.6 3.2 8 7.5 9.8 4.3-1.8 7.5-5.2 7.5-9.8V6L12 3Z" stroke="#0168b3" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" stroke="#0168b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Conduct history</li>
+        </ul>
+        <div class="cta-row rv">
+          <a class="btn" href="https://cmto.ca.thentiacloud.net/webs/cmto/register/#/">Search the register</a>
+          <a class="text-link" href="https://www.cmto.com/lookbeforeyoubook/">About the campaign</a>
+        </div>
+      </div>
+      <div>
+        <ul class="llist rv" aria-label="Public resources">
+          <li><a href="https://www.cmto.com/rmt-patients/what-to-expect-when-you-see-an-rmt/"><span class="lx">What to expect at an appointment<span class="desc">Consent, draping, privacy and your comfort</span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="https://www.cmto.com/rmt-patients/about-massage-therapists/"><span class="lx">About massage therapists<span class="desc">What RMTs do, and how they’re trained</span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="https://www.cmto.com/rmt-patients/how-we-can-help/"><span class="lx">How we can help<span class="desc">What the College does for the public</span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW REGULATION PROTECTS YOU -->
+  <section id="protect" aria-labelledby="protect-h">
+    <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#0168b3" stroke-width="1.8" stroke-linecap="round"/></svg>How regulation protects you</p>
+    <h2 id="protect-h" class="rv">A regulated profession — held to a public standard.</h2>
+    <div class="prose rv" style="margin-top:20px">
+      <p>Some health professions in Ontario are <strong>regulated</strong> and some are not. Massage therapy is regulated: CMTO oversees RMTs to protect the public interest. That means a Registered Massage Therapist has met the province’s requirements, follows enforceable standards, and is accountable through a formal complaints process.</p>
+    </div>
+    <div class="cta-row rv" style="margin-top:22px">
+      <a class="btn ghost" href="https://www.cmto.com/rmt-patients/how-regulation-protects-you/">How regulation protects you</a>
+    </div>
+  </section>
+
+  <!-- PROTECTED TITLES (bilingual proof point, reused component) -->
+  <section class="titles-band band-dark" aria-labelledby="titles-h">
+    <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#c7e8ff" stroke-width="1.8" stroke-linecap="round"/></svg>Protected titles · <span lang="fr">Titres protégés</span></p>
+    <h2 id="titles-h" class="rv">These titles are protected by law — in both official languages.</h2>
+    <p class="lede rv" style="color:#b9d4e6">Only CMTO registrants may use them. If someone offers “massage therapy” without registration, they are practising illegally.</p>
+    <ul class="titles-grid rv">
+      <li class="t-pair"><span class="en">Massage Therapist (MT)</span><span class="fr" lang="fr">Massothérapeute</span></li>
+      <li class="t-pair"><span class="en">Registered Massage Therapist (RMT)</span><span class="fr" lang="fr">Massothérapeute Inscrit(e)</span></li>
+      <li class="t-pair"><span class="en">Massage Therapy</span><span class="fr" lang="fr">Massothérapie</span></li>
+      <li class="t-pair"><span class="en">Therapeutic Massage</span><span class="fr" lang="fr">Massage Thérapeutique</span></li>
+    </ul>
+    <p class="after rv">See someone using these titles without being registered? <a href="https://www.cmto.com/concerns-complaints/illegal-practitioners/">Report illegal practice &rarr;</a></p>
+  </section>
+
+  <!-- WHAT TO EXPECT -->
+  <section id="expect" class="band-cream" aria-labelledby="expect-h">
+    <div class="split">
+      <div>
+        <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#0168b3" stroke-width="1.8" stroke-linecap="round"/></svg>What to expect</p>
+        <h2 id="expect-h" class="rv">Your appointment, your comfort.</h2>
+        <div class="prose rv" style="margin-top:20px">
+          <p>A Registered Massage Therapist should explain your treatment, ask for your <strong>consent</strong> before and during the session, and respect your <strong>privacy and draping</strong> at every step. You can ask questions, decline any part of treatment, and stop at any time.</p>
+        </div>
+        <div class="cta-row rv" style="margin-top:22px">
+          <a class="btn ghost" href="https://www.cmto.com/rmt-patients/what-to-expect-when-you-see-an-rmt/">What to expect when you see an RMT</a>
+        </div>
+      </div>
+      <div>
+        <ul class="llist rv" aria-label="Before your appointment">
+          <li><a href="https://cmto.ca.thentiacloud.net/webs/cmto/register/#/"><span class="lx">Check the register<span class="desc">Confirm your therapist is registered and in good standing</span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="https://www.cmto.com/lookbeforeyoubook/"><span class="lx">Look before you book<span class="desc">The public campaign, with a short video</span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="https://www.cmto.com/rmt-patients/funding-for-therapy-and-counselling/"><span class="lx">Funding for therapy &amp; counselling<span class="desc">Support if you’ve been harmed by an RMT</span></span><span class="ar" aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUR SAFETY -->
+  <section id="safety" aria-labelledby="safety-h">
+    <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#0168b3" stroke-width="1.8" stroke-linecap="round"/></svg>Your safety</p>
+    <h2 id="safety-h" class="rv">Zero tolerance for abuse.</h2>
+    <div class="alertbox rv" style="margin-top:22px">
+      <h3>CMTO has zero tolerance for sexual abuse by RMTs.</h3>
+      <p>Sexual abuse of a client by a massage therapist is never acceptable. Funding for therapy and counselling is available to clients who have been sexually abused by an RMT — and you can raise a concern at any time.</p>
+      <div class="links">
+        <a href="https://www.cmto.com/rmt-patients/zero-tolerance-for-abuse/">Zero tolerance for abuse &rarr;</a>
+        <a href="https://www.cmto.com/rmt-patients/funding-for-therapy-and-counselling/">Funding for therapy &amp; counselling &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCERNS -->
+  <section id="concerns" class="band-dark" aria-labelledby="concerns-h">
+    <div class="split">
+      <div>
+        <p class="kick rv"><svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 5.5 C 3.5 1.5, 6 1.5, 8.5 5.5 S 13.5 9.5, 17 5.5" fill="none" stroke="#c7e8ff" stroke-width="1.8" stroke-linecap="round"/></svg>Concerns &amp; complaints</p>
+        <h2 id="concerns-h" class="rv">If something isn’t right, tell us.</h2>
+        <p class="rv">Every complaint is reviewed impartially, and fairly to everyone involved. You don’t need to be certain that a rule was broken — if something felt wrong, the College wants to hear from you.</p>
+        <div class="acc-ctas rv">
+          <a class="btn on-dark" href="complaints.html">How complaints work</a>
+          <a class="text-link" href="https://cmto.ca.thentiacloud.net/webs/cmto/register/#/complaint-form">File a complaint &rarr;</a>
+        </div>
+      </div>
+      <div class="acc-side">
+        <div class="audio-call rv" style="margin-top:0;background:rgba(199,232,255,.1);border:1px solid rgba(199,232,255,.3)">
+          <span class="ic" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 13a8 8 0 1 1 16 0" stroke="#064c7e" stroke-width="2.2" stroke-linecap="round"/><rect x="3" y="13" width="4.5" height="7" rx="2" fill="#064c7e"/><rect x="16.5" y="13" width="4.5" height="7" rx="2" fill="#064c7e"/></svg>
+          </span>
+          <div>
+            <h3>The complaints process, in your language</h3>
+            <p>Audio guides walk you through every step in Arabic, Cantonese, French, Mandarin, Punjabi, Spanish and Tagalog.</p>
+            <p style="margin-top:8px"><a href="complaints.html#audio">Find the guides &rarr;</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </div><!-- /lang=en -->
+</main>
+
+<footer class="site" role="contentinfo">
+  <div class="f-top">
+    <div class="f-brand">
+      <span class="logo-chip"><img src="assets/logo.png" alt="College of Massage Therapists of Ontario" width="246" height="134"></span>
+      <p class="fr" lang="fr">L’Ordre des massothérapeutes de l’Ontario</p>
+      <p>Dedicated to excellence in protecting the public interest, guiding registrants, and promoting the highest possible quality of the practice of massage therapy.</p>
+      <div class="socials">
+        <a href="https://twitter.com/collegeofmt" aria-label="CMTO on X (Twitter)"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.3-6.5L4.2 21H1l7.8-8.9L1.5 3h6.9l4.8 6 4.5-6Zm-1.2 16h1.9L6.9 4.9H4.9L16.5 19Z"/></svg></a>
+        <a href="https://www.facebook.com/CollegeMT" aria-label="CMTO on Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.6l.4-3h-3V9.1c0-.9.3-1.5 1.6-1.5h1.5V4.9c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.7v7h2.8Z"/></svg></a>
+        <a href="https://www.instagram.com/collegeofmt/" aria-label="CMTO on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.youtube.com/user/CMTOVideos" aria-label="CMTO on YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12s0-3.3-.4-4.9a2.6 2.6 0 0 0-1.8-1.8C18.2 4.9 12 4.9 12 4.9s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7C2 8.7 2 12 2 12s0 3.3.4 4.9c.2.9.9 1.6 1.8 1.8 1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.9.4-4.9ZM10 15.3V8.7l5.8 3.3-5.8 3.3Z"/></svg></a>
+        <a href="https://www.linkedin.com/company/college-of-massage-therapists-of-ontario" aria-label="CMTO on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 8.5H3.7V21h2.8V8.5ZM5.1 3.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM21 13.6c0-3.2-1.7-5.4-4.5-5.4-1.5 0-2.5.8-3 1.6V8.5H10.7V21h2.8v-6.5c0-1.7.8-2.7 2.2-2.7 1.3 0 2.2.9 2.2 2.7V21H21v-7.4Z"/></svg></a>
+      </div>
+    </div>
+    <nav aria-label="Site sections">
+      <h4>Sections</h4>
+      <ul>
+        <li><a href="about-cmto.html">About CMTO</a></li>
+        <li><a href="become-an-rmt.html">Become an RMT</a></li>
+        <li><a href="rmts.html">RMTs</a></li>
+        <li><a href="patients.html">RMT Patients</a></li>
+        <li><a href="complaints.html">Concerns &amp; Complaints</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Quick links">
+      <h4>Quick links</h4>
+      <ul>
+        <li><a href="https://cmto.ca.thentiacloud.net/webs/cmto/register/#/">Find an RMT ↗</a></li>
+        <li><a href="https://cmto.ca.thentiacloud.net/webs/cmto/service/#/login">Registrant Login ↗</a></li>
+        <li><a href="standards.html">Standards &amp; Rules</a></li>
+        <li><a href="https://www.cmto.com/latest-news/">Latest News</a></li>
+        <li><a href="https://www.cmto.com/about-cmto/contact-us/">Contact Us</a></li>
+        <li><a href="https://www.cmto.com/en-francais/" lang="fr" hreflang="fr">En Français</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h4>Contact</h4>
+      <address>
+        1867 Yonge Street, Suite 810<br>
+        Toronto, ON M4S 1Y5<br><br>
+        Tel: <a href="tel:+14164892626">416-489-2626</a><br>
+        Toll-free (Ontario): <a href="tel:+18004651933">1-800-465-1933</a><br>
+        Fax: 416-489-2625<br>
+        <a href="mailto:cmto@cmto.com">cmto@cmto.com</a>
+      </address>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <p>© 2026 College of Massage Therapists of Ontario. All rights reserved.</p>
+    <div class="legal-links">
+      <a href="https://www.cmto.com/policies/">Policies</a>
+      <a href="https://www.cmto.com/sitemaps/">Sitemaps</a>
+      <span>Design concept (storyboard) — not the official CMTO website.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var doc = document.documentElement;
+  var qs = new URLSearchParams(location.search);
+
+  /* motion gating — hidden states exist only under html.anim (headless-safe) */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (qs.get('static') === '1' || reduce) {
+    doc.classList.add('no-motion');
+  } else if ('IntersectionObserver' in window) {
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){
+      doc.classList.add('anim');
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, {rootMargin: '0px 0px -8% 0px', threshold: 0.05});
+      document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+    });});
+  }
+
+  /* EN/FR toggle — same bilingual-ready architecture as the home */
+  var STR = {
+"en": {
+"nav_public": "For the public",
+"nav_rmts": "For RMTs",
+"nav_become": "Become an RMT",
+"nav_complaints": "Complaints",
+"nav_about": "About",
+"nav_login_t": "Registrant login",
+"nav_find": "Find an RMT",
+"crumb_home": "Home",
+"j:Our role": "Our role",
+"j:History": "History",
+"j:Governance": "Governance",
+"j:Legislation": "Legislation",
+"j:Accountability": "Accountability",
+"j:Newsroom": "Newsroom",
+"j:Before you apply": "Before you apply",
+"j:Pathways": "Pathways",
+"j:Examinations": "Examinations",
+"j:Jurisprudence": "Jurisprudence",
+"j:Fair practices": "Fair practices",
+"j:File a complaint": "File a complaint",
+"j:The process": "The process",
+"j:In your language": "In your language",
+"j:Hearings": "Hearings",
+"j:Other reports": "Other reports",
+"j:Support": "Support",
+"j:Find an RMT": "Find an RMT",
+"j:Look before you book": "Look before you book",
+"j:How you’re protected": "How you’re protected",
+"j:What to expect": "What to expect",
+"j:Your safety": "Your safety",
+"j:Concerns": "Concerns",
+"j:Login": "Login",
+"j:Standards": "Standards",
+"j:STRiVE": "STRiVE",
+"j:Renewal": "Renewal",
+"j:Manage registration": "Manage registration",
+"j:Resources": "Resources",
+"crumb_cur": "RMT Patients",
+"he_eyebrow": "For the public · Patients",
+"he_h1a": "Massage therapy you can",
+"he_h1b": "trust",
+"he_h1c": ".",
+"he_lede": "Massage therapy is one of Ontario’s regulated health professions. Before you book, you can check that your therapist is registered — and know exactly what to expect."
+},
+"fr": {
+"nav_public": "Pour le public",
+"nav_rmts": "Pour les massothérapeutes",
+"nav_become": "Devenir massothérapeute",
+"nav_complaints": "Plaintes",
+"nav_about": "À propos",
+"nav_login_t": "Connexion au portail",
+"nav_find": "Trouver un massothérapeute",
+"crumb_home": "Accueil",
+"j:Our role": "Notre rôle",
+"j:History": "Histoire",
+"j:Governance": "Gouvernance",
+"j:Legislation": "Législation",
+"j:Accountability": "Reddition de comptes",
+"j:Newsroom": "Salle de presse",
+"j:Before you apply": "Avant de postuler",
+"j:Pathways": "Parcours",
+"j:Examinations": "Examens",
+"j:Jurisprudence": "Jurisprudence",
+"j:Fair practices": "Pratiques équitables",
+"j:File a complaint": "Déposer une plainte",
+"j:The process": "Le processus",
+"j:In your language": "Dans votre langue",
+"j:Hearings": "Audiences",
+"j:Other reports": "Autres signalements",
+"j:Support": "Soutien",
+"j:Find an RMT": "Trouver un massothérapeute",
+"j:Look before you book": "Vérifiez avant de réserver",
+"j:How you’re protected": "Votre protection",
+"j:What to expect": "À quoi s’attendre",
+"j:Your safety": "Votre sécurité",
+"j:Concerns": "Préoccupations",
+"j:Login": "Connexion",
+"j:Standards": "Normes",
+"j:STRiVE": "STRiVE",
+"j:Renewal": "Renouvellement",
+"j:Manage registration": "Gérer l’inscription",
+"j:Resources": "Ressources",
+"crumb_cur": "Patients",
+"he_eyebrow": "Pour le public · Patients",
+"he_h1a": "Une massothérapie en qui vous pouvez avoir",
+"he_h1b": "confiance",
+"he_h1c": ".",
+"he_lede": "La massothérapie est l’une des professions de la santé réglementées de l’Ontario. Avant de réserver, vous pouvez vérifier que votre massothérapeute est inscrit(e) — et savoir exactement à quoi vous attendre."
+}
+};
+  var TITLES = { en: "For the public — Find an RMT & know your rights · CMTO", fr: "Pour le public — Trouver un massothérapeute · L’Ordre" };
+  var current = 'en';
+  var btn = document.getElementById('langToggle');
+  function apply(lang){
+    current = lang;
+    document.querySelectorAll('[data-i]').forEach(function(el){
+      var k = el.getAttribute('data-i');
+      if (STR[lang][k] !== undefined) el.textContent = STR[lang][k];
+    });
+    doc.lang = lang;
+    doc.classList.toggle('fr', lang === 'fr');
+    document.title = TITLES[lang];
+    if (lang === 'fr') {
+      btn.textContent = 'EN — English'; btn.setAttribute('lang','en'); btn.setAttribute('aria-pressed','true');
+    } else {
+      btn.textContent = 'FR — Français'; btn.setAttribute('lang','fr'); btn.setAttribute('aria-pressed','false');
+    }
+  }
+  btn.addEventListener('click', function(){ apply(current === 'en' ? 'fr' : 'en'); });
+  if (qs.get('lang') === 'fr') apply('fr');
+
+  /* external links open in a new tab (keep visitors on the demo) */
+  document.querySelectorAll('a[href^="http"]').forEach(function(a){
+    if (a.hostname && a.hostname !== location.hostname) {
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener noreferrer');
+    }
+  });
+})();
+</script>
+
+<style>.ribbon,.sb-badge{display:none!important}</style>
+</body>
+</html>
